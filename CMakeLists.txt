@@ -1,10 +1,10 @@
 cmake_minimum_required(VERSION 3.14)
 project(fast_lio)
 
-SET(CMAKE_BUILD_TYPE "Debug")
+set(CMAKE_BUILD_TYPE "Release")
 
-ADD_COMPILE_OPTIONS(-std=c++14 )
-ADD_COMPILE_OPTIONS(-std=c++14 )
+ADD_COMPILE_OPTIONS(-std=c++17 )
+ADD_COMPILE_OPTIONS(-std=c++17 )
 set( CMAKE_CXX_FLAGS "-std=c++14 -O3" )
 
 add_definitions(-DROOT_DIR=\"${CMAKE_CURRENT_SOURCE_DIR}/\")
@@ -69,6 +69,8 @@ set(PCL_INCLUDE_DIRS /usr/include/pcl-1.12)
 message(Eigen: ${EIGEN3_INCLUDE_DIR})
 
 find_package(OpenCV REQUIRED)
+
+find_package(rosidl_default_generators REQUIRED)
 
 # generate custom msg headers
 set(FLIO_INTERFACES fast_lio_interfaces)

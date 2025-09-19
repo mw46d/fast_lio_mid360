@@ -5,7 +5,7 @@
 #include <Eigen/Eigen>
 #include <pcl/point_types.h>
 #include <pcl/point_cloud.h>
-#include <eigen_conversions/eigen_msg.h>
+// MARCO 20250917 #include <eigen_conversions/eigen_msg.h>
 
 using namespace std;
 using namespace Eigen;

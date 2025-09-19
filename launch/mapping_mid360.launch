@@ -1,8 +1,7 @@
 <launch>
 <!-- Launch file for Livox Mid360 LiDAR -->
-
-	<arg name="rviz" default="true" />
+    <arg name="rviz" default="true" />
     <node pkg="fast_lio" exec="fastlio_mapping" name="laserMapping" output="screen">
-	<param from="$(find-pkg-share fast_lio)/config/mid360.yaml" />
+        <param from="$(find-pkg-share fast_lio)/config/mid360.yaml" />
     </node>
 </launch>
